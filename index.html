@@ -54,7 +54,7 @@ function spawnZombie(){
  const r=Math.random(),brute=r>.92&&state.wave>=3,runner=r>.72&&r<=.92&&state.wave>=2;
  const type=brute?'brute':runner?'runner':'walker';
  const hp=brute?68:runner?28:38;
- state.zombies.push({type,x:0.1,y:2+(Math.random()*3),hp,hpMax:hp,speed:(brute?.055:runner?.12:.07)*(hasTech('radio')?.9:1),attack:brute?14:7,hit:0});
+ state.zombies.push({type,x:0.1,y:2+(Math.random()*3),hp,hpMax:hp,speed:(brute?.055:runner?.12:.07)*(hasTech('radio')?.9:1),attack:brute?14:7,hit:0,cool:0});
  state.spawned++;
 }
 
